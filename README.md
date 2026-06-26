@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Lakshmi Narayana Vuta</h1>
+<h1 align="center">Hi 👋, I'm LAKSHMI NARAYANA VUTA</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&color=36BCF7&center=true&vCenter=true&width=600&lines=Java+Full+Stack+Developer;Spring+Boot+Developer;Hibernate+%7C+MySQL+%7C+Java;Building+Real+World+Projects" />
