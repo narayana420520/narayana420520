@@ -50,7 +50,7 @@ Spring MVC issue tracking platform.
 
 # 🌐 Connect With Me
 
-📧 Email:vutalucky@gmail.com
+📧 Email:narayanavuta03@gmail.com
 
 💼 LinkedIn:https://www.linkedin.com/in/narayana157/
 ## 📈 Contribution Graph
